@@ -1,0 +1,16 @@
+{
+  "name": "zalo-ff-bot",
+  "version": "1.0.0",
+  "description": "Zalo Bot tra cuu diem Free Fire (chuyen doi tu Discord bot)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.53",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "zalo-bot-js": "^0.1.0"
+  }
+}
